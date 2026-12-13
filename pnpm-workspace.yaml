@@ -2,5 +2,7 @@ onlyBuiltDependencies:
   - esbuild
   - workerd
 allowBuilds:
+  '@firebase/util': false
   esbuild: true
+  protobufjs: false
   workerd: true
